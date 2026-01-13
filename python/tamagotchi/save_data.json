@@ -1,0 +1,13 @@
+{
+    "jméno": "Alie",
+    "hlad": 70,
+    "žízen": 10,
+    "barva": "fialová",
+    "životy": 100,
+    "čistota": 100,
+    "energie": 80,
+    "žije": true,
+    "věk": 0,
+    "něštastnost": false,
+    "nemoc": false
+}
